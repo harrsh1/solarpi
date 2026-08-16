@@ -12,3 +12,21 @@ a { color: inherit; }
     color: #9aa3b2;
     font-size: 14px;
 }
+.app-shell {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.app-shell main {
+    flex: 1;
+}
+
+.site-footer {
+    margin-top: 40px;
+    padding: 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+}
