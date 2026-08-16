@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const solarApi = axios.create({
-    baseURL: `${import.meta.env.VITE_API_URL}/api/solar`,
+    baseURL: "https://solarpi-api.onrender.com/api/solar",
     timeout: 60000
 });
 
